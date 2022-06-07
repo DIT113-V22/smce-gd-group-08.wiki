@@ -4,3 +4,4 @@ This repository investigates how to modify a RayCast Car to drive on a vertical 
 Even so, it looks like when a node inherits from RigidBody whether you custom write its physics or not, any collision shapes you apply confuse the physics server and make it apply the default physics in collisions. 
 Therefore, the solution to this is either go for Area3d type of node and hardcode forces and collision response or make the car drive vertically fighting its own weight with increased motor impulse. 
 As for now, the WorkCar drives up and down but no collision shapes are supported.
+You can see [here](https://photos.app.goo.gl/Dxy5Bc47y1zjBrNQ8)
