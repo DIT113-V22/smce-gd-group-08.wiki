@@ -10,6 +10,6 @@ Even so, it looks like when a node inherits from RigidBody whether you custom wr
 
 Therefore, the solution to this is either 
 * go for Area3d type of node and hardcode forces and collision response 
-* make the car drive vertically fighting its own weight with increased motor impulse.
+* make the car drive vertically fighting its own weight with increased motor impulse. (the car would be climbing a few meters tops)
  
 As for now, the WorkCar drives up and down but no collision shapes are supported.
